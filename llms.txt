@@ -1,0 +1,47 @@
+# vtfbs.com — Vetted Thinking | The Forest Business School Library
+
+> vtfbs.com is the library of The Forest Business School (FBS), a program of Northeast Forests LLC in Moretown, Vermont. It collects free field reports, research papers, market briefs and tools for loggers, foresters, mill owners and other working-lands businesses. Each piece lives on its own short address (keyword.vtfbs.com). New Woods Run Digest research papers are added most weeks.
+
+- Publisher: The Forest Business School (https://forestenterprise.org/), directed by Dr. Steven Bick, CF
+- Contact: FBS@northeastforests.com
+- Programs and applications: https://forestenterprise.org/
+
+## Markets and Wood Flows
+
+- [Business and Market Responses to the Loss of Low-Grade Wood Markets in the United States](https://pivot.vtfbs.com/): Research paper. A national study of how businesses, cooperatives, communities and institutions respond when low-grade wood markets disappear.
+
+## Operations and Throughput
+
+- [Woods to Wheels: Every Gallon Counts](https://fuel.vtfbs.com/): Report and calculator. Diesel use in timber harvesting and log trucking across the United States and Canada, with regional studies and a fuel-cost-per-ton-hauled calculator.
+
+## Business and Planning
+
+- [Vermont Agriculture & Timber Disaster Assistance Guide](https://disaster.vtfbs.com/): Guide. What Vermont logging operations, timber producers and landowners should document before disaster-assistance applications open. Informational, not official state guidance.
+- [Build Your Free Business Website](https://build.vtfbs.com/): Guide. A step-by-step guide to building a professional business website for $0.
+
+## Field Library
+
+- [Ernest Wells Blue: Forester, Ranger, Innovator](https://blue.vtfbs.com/): History. A sourced biography of the Biltmore-trained New York district forest ranger behind the Indian Fire Pump.
+
+## Field Tools
+
+- [LiVT: Log in Vermont](https://www.loginvt.com/): Calculator. A free logging business profitability calculator: overhead, costs, production revenue, profit and return.
+- [CARBINE: Forest Carbon Scenario Explorer](https://carbine.forestenterprise.org/): Scenario tool. Compare management scenarios, carbon estimates, volume and stand conditions in the browser, using the USDA Forest Service Forest Vegetation Simulator.
+
+## Peer Groups and Programs
+
+- [Peer Group Digest](https://peer.vtfbs.com/): Friday digest. Practical business ideas for small working-lands businesses, with concrete examples and questions worth discussing.
+- [PG13-Machine](https://pg.vtfbs.com/): Portal, FBS peer group members only. Members request research, a quick lookup or help from Steve.
+- [High Agency Intensive, Sessions 1–4](https://ha1.vtfbs.com/): Course pages for participants, PIN required.
+
+## Woods Run Digest
+
+- [Woods Run Digest](https://woodsrun.forestenterprise.org/): The daily forestry and forest-products brief from The Forest Business School: timber sales, delivered wood, mill capacity, procurement, financing, equipment, trucking, biomass and market signals, with direct links to original sources. Free.
+- [Subscribe](https://subscribe.forestenterprise.org/): Free signup; no payment details needed.
+- [Research desk](https://woodsrun.forestenterprise.org/research/): Longer, source-checked papers. Each is posted on vtfbs.com on its own short address.
+
+## Optional
+
+- [The Forest Business School](https://forestenterprise.org/): Six-month Essentials program (free to accepted participants through partner funding) and short courses: Project Flow in Forestry, Technology & Automation, Rural Entrepreneurship, High Agency Intensive.
+- [FBS Podcast on Apple Podcasts](https://podcasts.apple.com/us/podcast/the-fbs-podcast/id1787404977)
+- [Northeast Forests LLC](https://www.northeastforests.com/)
