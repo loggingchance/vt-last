@@ -8,20 +8,20 @@
 
 ## Markets and Wood Flows
 
-- [Business and Market Responses to the Loss of Low-Grade Wood Markets in the United States](https://pivot.vtfbs.com/): Research paper. A national study of how businesses, cooperatives, communities and institutions respond when low-grade wood markets disappear.
+- [Business and Market Responses to the Loss of Low-Grade Wood Markets in the United States](https://pivot.vtfbs.com/): Research paper, July 2026. A national study of how businesses, cooperatives, communities and institutions respond when low-grade wood markets disappear.
 
 ## Operations and Throughput
 
-- [Woods to Wheels: Every Gallon Counts](https://fuel.vtfbs.com/): Report and calculator. Diesel use in timber harvesting and log trucking across the United States and Canada, with regional studies and a fuel-cost-per-ton-hauled calculator.
+- [Woods to Wheels: Every Gallon Counts](https://fuel.vtfbs.com/): Report and calculator, updated November 2026. Diesel use in timber harvesting and log trucking across the United States and Canada, with regional studies and a fuel-cost-per-ton-hauled calculator.
 
 ## Business and Planning
 
-- [Vermont Agriculture & Timber Disaster Assistance Guide](https://disaster.vtfbs.com/): Guide. What Vermont logging operations, timber producers and landowners should document before disaster-assistance applications open. Informational, not official state guidance.
+- [Vermont Agriculture & Timber Disaster Assistance Guide](https://disaster.vtfbs.com/): Guide. What Vermont logging operations, timber producers and landowners need to document for the state's disaster-assistance program. Informational, not official state guidance. State applications are open through January 31, 2027: https://fpr.vermont.gov/forests/watershed-forestry/vermont-timber-disaster-assistance-program
 - [Build Your Free Business Website](https://build.vtfbs.com/): Guide. A step-by-step guide to building a professional business website for $0.
 
 ## Field Library
 
-- [Ernest Wells Blue: Forester, Ranger, Innovator](https://blue.vtfbs.com/): History. A sourced biography of the Biltmore-trained New York district forest ranger behind the Indian Fire Pump.
+- [Ernest Wells Blue: Forester, Ranger, Innovator](https://blue.vtfbs.com/): History, August 2026. A sourced biography of the Biltmore-trained New York district forest ranger behind the Indian Fire Pump.
 
 ## Field Tools
 
@@ -30,7 +30,7 @@
 
 ## Peer Groups and Programs
 
-- [Peer Group Digest](https://peer.vtfbs.com/): Friday digest. Practical business ideas for small working-lands businesses, with concrete examples and questions worth discussing.
+- [Peer Group Digest](https://peer.vtfbs.com/): Friday digest for FBS peer group members. Practical business ideas for small working-lands businesses, with concrete examples and questions worth discussing.
 - [PG13-Machine](https://pg.vtfbs.com/): Portal, FBS peer group members only. Members request research, a quick lookup or help from Steve.
 - [High Agency Intensive, Sessions 1–4](https://ha1.vtfbs.com/): Course pages for participants, PIN required.
 
