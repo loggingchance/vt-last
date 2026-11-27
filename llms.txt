@@ -1,6 +1,6 @@
 # vtfbs.com — Vetted Thinking | The Forest Business School Library
 
-> vtfbs.com is the library of The Forest Business School (FBS), a program of Northeast Forests LLC. It collects free field reports, research papers, market briefs and tools for loggers, foresters, mill owners and other working-lands businesses. Each piece lives on its own short address (keyword.vtfbs.com). New Woods Run Digest research papers are added most weeks.
+> vtfbs.com is the library of The Forest Business School, a program of Northeast Forests LLC. It collects free field reports, research papers, market briefs and tools for loggers, foresters, mill owners and other working-lands businesses. Each piece lives on its own short address (keyword.vtfbs.com). New Woods Run Digest research papers are added most weeks.
 
 - Publisher: The Forest Business School (https://forestenterprise.org/), directed by Dr. Steven Bick, CF
 - Contact: FBS@northeastforests.com
@@ -30,8 +30,8 @@
 
 ## Peer Groups and Programs
 
-- [Peer Group Digest](https://peer.vtfbs.com/): Friday digest for FBS peer group members. Practical business ideas for small working-lands businesses, with concrete examples and questions worth discussing.
-- [PG13-Machine](https://pg.vtfbs.com/): Portal, FBS peer group members only. Members request research, a quick lookup or help from Steve.
+- [Peer Group Digest](https://peer.vtfbs.com/): Friday digest for The Forest Business School peer group members. Practical business ideas for small working-lands businesses, with concrete examples and questions worth discussing.
+- [PG13-Machine](https://pg.vtfbs.com/): Portal, for The Forest Business School peer group members only. Members request research, a quick lookup or help from Steve.
 - [High Agency Intensive, Sessions 1–4](https://ha1.vtfbs.com/): Course pages for participants, PIN required.
 
 ## Woods Run Digest
@@ -43,5 +43,5 @@
 ## Optional
 
 - [The Forest Business School](https://forestenterprise.org/): Six-month Essentials program (free to accepted participants through partner funding) and short courses: Project Flow in Forestry, Technology & Automation, Rural Entrepreneurship, High Agency Intensive.
-- [FBS Podcast on Apple Podcasts](https://podcasts.apple.com/us/podcast/the-fbs-podcast/id1787404977)
+- [The Forest Business School podcast on Apple Podcasts](https://podcasts.apple.com/us/podcast/the-fbs-podcast/id1787404977)
 - [Northeast Forests LLC](https://www.northeastforests.com/)

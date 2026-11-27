@@ -235,7 +235,7 @@
       "@type": "Periodical",
       "name": "Peer Group Digest",
       "url": "https://peer.vtfbs.com/",
-      "description": "A Friday note for FBS peer group members: practical business ideas for small working-lands businesses, with concrete examples and questions worth discussing.",
+      "description": "A Friday note for The Forest Business School peer group members: practical business ideas for small working-lands businesses, with concrete examples and questions worth discussing.",
       "genre": "Digest",
       "about": "Peer Groups and Programs",
       "publisher": {
@@ -244,7 +244,7 @@
       "inLanguage": "en",
       "audience": {
        "@type": "Audience",
-       "audienceType": "FBS peer group members"
+       "audienceType": "The Forest Business School peer group members"
       }
      }
     },
@@ -262,7 +262,7 @@
       },
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web browser",
-      "conditionsOfAccess": "FBS peer group members only"
+      "conditionsOfAccess": "The Forest Business School peer group members only"
      }
     },
     {
@@ -272,7 +272,7 @@
       "@type": "CreativeWork",
       "name": "High Agency Intensive, Sessions 1–4",
       "url": "https://ha1.vtfbs.com/",
-      "description": "Pre-session work, notes and resources for each session of the FBS High Agency Intensive.",
+      "description": "Pre-session work, notes and resources for each session of The Forest Business School's High Agency Intensive.",
       "genre": "Course pages",
       "about": "Peer Groups and Programs",
       "publisher": {
@@ -335,6 +335,9 @@
   --hemlock:#0E211A;--hemlock-2:#163026;--hemlock-3:#1D3C2F;
   --paper:#EAEBE4;--paper-2:#F4F5EF;--ink:#131A16;
   --moss:#5E6C5B;--sage:#9BAB96;--paint:#E2601C;--paint-deep:#B8460E;
+  /* Second accent: Tamarack Gold. Use sparingly; orange stays the action color.
+     Text use only on hemlock (7.6:1) / hemlock-2 (6.4:1). On paper it is a rule or a fill under ink text, never text. */
+  --gold:#D4A84A;
   --rule:rgba(19,26,22,.14);--rule-dark:rgba(234,235,228,.16);
   --measure:1120px;--pad:clamp(20px,5vw,64px);
   --display:'FBS Display',Helvetica,Arial,sans-serif;
@@ -435,16 +438,16 @@ h3{font-family:var(--display);font-weight:700;letter-spacing:-.012em;line-height
 /* Library */
 .cat{margin-bottom:clamp(40px,5vw,64px);}
 .cat:last-child{margin-bottom:0;}
-.cat-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 20px;border-bottom:2px solid var(--ink);padding-bottom:.6rem;margin-bottom:0;}
+.cat-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 20px;border-bottom:3px solid var(--gold);padding-bottom:.6rem;margin-bottom:0;}
 .cat-head h3{font-size:clamp(1.2rem,2vw,1.5rem);text-transform:uppercase;margin:0;}
 .cat-head p{margin:0;color:var(--moss);font-size:.95rem;max-width:56ch;}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:0;list-style:none;margin:0;padding:0;border-left:1px solid var(--rule);}
 @media (max-width:900px){.cards{grid-template-columns:repeat(2,1fr);}}
 @media (max-width:600px){.cards{grid-template-columns:1fr;}}
 .card{position:relative;background:var(--paper-2);border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:clamp(22px,2.4vw,30px) clamp(20px,2.2vw,28px);display:flex;flex-direction:column;transition:background .15s;}
-.card:hover,.card:focus-within{background:#fff;}
-.card .type{font-family:var(--mono);font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--paint);margin:0 0 .9rem;display:flex;gap:10px;align-items:center;flex-wrap:wrap;}
-.card .type .new{background:var(--paint);color:#fff;padding:.15em .55em;letter-spacing:.14em;}
+.card:hover,.card:focus-within{background:#fff;box-shadow:inset 0 3px 0 var(--gold);}
+.card .type{font-family:var(--mono);font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--paint-deep);margin:0 0 .9rem;display:flex;gap:10px;align-items:center;flex-wrap:wrap;}
+.card .type .new{background:var(--gold);color:var(--ink);padding:.15em .55em;letter-spacing:.14em;}
 .card .type .lock{color:var(--moss);}
 .card h4{font-family:var(--display);font-weight:700;font-size:1.08rem;line-height:1.22;letter-spacing:-.01em;margin:0 0 .55rem;}
 .card h4 a{text-decoration:none;}
@@ -472,9 +475,11 @@ h3{font-family:var(--display);font-weight:700;letter-spacing:-.012em;line-height
 .papers-note{margin-top:clamp(30px,4vw,44px);padding:20px 22px;border:1px solid var(--rule-dark);background:rgba(234,235,228,.04);}
 .papers-note .eyebrow{margin-bottom:.5rem;}
 .papers-note p{color:var(--paper);font-size:.98rem;}
-.papers-note a{color:var(--paper);text-decoration-color:var(--paint);text-underline-offset:3px;}
+.papers-note a{color:var(--paper);text-decoration-color:var(--gold);text-underline-offset:3px;}
+.papers-note a:hover{color:var(--gold);}
+.papers-note .eyebrow{color:var(--gold);}
 
-/* FBS programs strip */
+/* School programs strip */
 .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border-block:1px solid var(--rule);}
 @media (max-width:900px){.grid-3{grid-template-columns:1fr;}}
 .cell{background:rgba(240,241,234,.9);padding:clamp(24px,2.6vw,34px) clamp(20px,2.2vw,30px);}
@@ -508,7 +513,7 @@ footer a:hover,footer a:focus-visible{border-bottom-color:var(--paint);}
       <a href="#library">Library</a>
       <a href="#woods-run"><span class="long">Woods Run </span>Digest</a>
       <a class="hide-sm" href="#programs">Programs</a>
-      <a class="btn btn-paint btn-sm" href="https://forestenterprise.org/" aria-label="forestenterprise.org, the main Forest Business School site"><span class="long">forestenterprise.org</span><span class="short">FBS</span> ↗</a>
+      <a class="btn btn-paint btn-sm" href="https://forestenterprise.org/" aria-label="forestenterprise.org, the main Forest Business School site"><span class="long">forestenterprise.org</span><span class="short">Main site</span> ↗</a>
     </nav>
   </div>
 </header>
@@ -535,7 +540,7 @@ footer a:hover,footer a:focus-visible{border-bottom-color:var(--paint);}
       <div><dt>Published by</dt><dd>The Forest Business School</dd></div>
       <div><dt>Written for</dt><dd>Loggers, foresters, mills and working-lands businesses</dd></div>
       <div><dt>New research</dt><dd>Woods Run Digest papers, added most weeks</dd></div>
-      <div><dt>Cost</dt><dd>Free to read and use</dd></div>
+      <div><dt>Cost</dt><dd>Free to read, link and use</dd></div>
     </dl>
   </div>
 </section>
@@ -670,13 +675,13 @@ footer a:hover,footer a:focus-visible{border-bottom-color:var(--paint);}
 
     <!-- CATEGORY: Peer Groups and Programs (member and participant pages) -->
     <div class="cat" id="peer">
-      <div class="cat-head"><h3>Peer Groups and Programs</h3><p>Pages for FBS peer group members and course participants.</p></div>
+      <div class="cat-head"><h3>Peer Groups and Programs</h3><p>Pages for The Forest Business School's peer group members and course participants.</p></div>
       <ul class="cards">
         <!-- ADD NEW PEER/PROGRAM CARD HERE -->
         <li class="card">
           <p class="type">Digest · Fridays</p>
           <h4><a href="https://peer.vtfbs.com/">Peer Group Digest</a></h4>
-          <p>A Friday note for FBS peer group members: practical business ideas for small working-lands businesses, with concrete examples and questions worth discussing.</p>
+          <p>A Friday note for The Forest Business School peer group members: practical business ideas for small working-lands businesses, with concrete examples and questions worth discussing.</p>
           <span class="key">peer.vtfbs.com</span>
         </li>
         <li class="card">
@@ -689,7 +694,7 @@ footer a:hover,footer a:focus-visible{border-bottom-color:var(--paint);}
           <p class="type">Course pages <span class="lock">· PIN required</span></p>
           <h4><a href="https://ha1.vtfbs.com/" rel="nofollow">High Agency Intensive, Sessions 1–4</a></h4>
           <p class="also">Session <a href="https://ha1.vtfbs.com/" rel="nofollow">1</a> · <a href="https://ha2.vtfbs.com/" rel="nofollow">2</a> · <a href="https://ha3.vtfbs.com/" rel="nofollow">3</a> · <a href="https://ha4.vtfbs.com/" rel="nofollow">4</a></p>
-          <p>Pre-session work, notes and resources for each session of the FBS High Agency Intensive.</p>
+          <p>Pre-session work, notes and resources for each session of The Forest Business School's High Agency Intensive.</p>
           <span class="key">ha1–ha4.vtfbs.com</span>
         </li>
       </ul>
@@ -748,7 +753,7 @@ footer a:hover,footer a:focus-visible{border-bottom-color:var(--paint);}
       <div class="cell">
         <span class="n">03 / Since 2020</span>
         <h3>Vermont roots, national reach</h3>
-        <p>FBS has run a Vermont track since 2020. The final Vermont-only Essentials cohort runs October 2026 through March 2027, and the program is now national.</p>
+        <p>The Forest Business School has run a Vermont track since 2020. The final Vermont-only Essentials cohort runs October 2026 through March 2027, and the program is now national.</p>
         <a class="btn btn-ink btn-sm" href="https://forestenterprise.org/">Apply or ask ↗</a>
       </div>
     </div>
@@ -769,7 +774,7 @@ footer a:hover,footer a:focus-visible{border-bottom-color:var(--paint);}
         <p>Contact: <a href="mailto:FBS@northeastforests.com">FBS@northeastforests.com</a></p>
       </div>
       <div>
-        <h3>FBS</h3>
+        <h3>The School</h3>
         <ul>
           <li><a href="https://forestenterprise.org/">forestenterprise.org</a></li>
           <li><a href="https://subscribe.forestenterprise.org/">Woods Run Digest sign-up</a></li>
@@ -780,15 +785,15 @@ footer a:hover,footer a:focus-visible{border-bottom-color:var(--paint);}
       <div>
         <h3>Listen and follow</h3>
         <ul>
-          <li><a href="https://podcasts.apple.com/us/podcast/the-fbs-podcast/id1787404977">FBS Podcast on Apple</a></li>
-          <li><a href="https://open.spotify.com/show/6D7HFnnYBZXHFdBkirNuQX">FBS Podcast on Spotify</a></li>
-          <li><a href="https://www.youtube.com/@Steve07870/podcasts">FBS Podcast on YouTube</a></li>
+          <li><a href="https://podcasts.apple.com/us/podcast/the-fbs-podcast/id1787404977">Podcast on Apple</a></li>
+          <li><a href="https://open.spotify.com/show/6D7HFnnYBZXHFdBkirNuQX">Podcast on Spotify</a></li>
+          <li><a href="https://www.youtube.com/@Steve07870/podcasts">Podcast on YouTube</a></li>
           <li><a href="https://x.com/ForestBizSchool">X: @ForestBizSchool</a></li>
           <li><a href="https://www.instagram.com/northeastforests/">Instagram: @northeastforests</a></li>
         </ul>
       </div>
     </div>
-    <div class="legal"><span>© 2026 Northeast Forests LLC</span><span>vtfbs.com · short addresses for FBS work</span></div>
+    <div class="legal"><span>© 2026 Northeast Forests LLC</span><span>vtfbs.com · short addresses for The Forest Business School's work</span></div>
   </div>
 </footer>
 </body>
